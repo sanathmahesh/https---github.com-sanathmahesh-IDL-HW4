@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m tests.test_dataset_lm)",
+      "Bash(python -c ':*)",
+      "Bash(pip install:*)",
+      "Bash(python -m tests.test_mask_causal)",
+      "Bash(python -m tests.test_mask_padding)",
+      "Bash(python -m tests.test_sublayer_selfattention)",
+      "Bash(python -m tests.test_sublayer_feedforward)",
+      "Bash(python -m tests.test_sublayer_crossattention)",
+      "Bash(python -m tests.test_decoderlayer_selfattention)",
+      "Bash(python -m tests.test_decoderlayer_crossattention)",
+      "Bash(python -m tests.test_encoderlayer_selfattention)",
+      "Bash(python -m tests.test_transformer_encoder_decoder)"
+    ]
+  }
+}
